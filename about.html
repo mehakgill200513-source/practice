@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | HeelAura</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1 class="logo">HeelAura</h1>
+
+        <div class="nav-links">
+            <button onclick="showAlert('Welcome Home!')">Home</button>
+            <button onclick="showAlert('Our Collection')">Collection</button>
+            <button onclick="showAlert('About HeelAura')">About</button>
+            <button onclick="showAlert('Contact Us')">Contact</button>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about">
+
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=1200&q=90"
+                 alt="Elegant heels">
+        </div>
+
+        <div class="content">
+            <p class="tag">OUR STORY</p>
+
+            <h2>About <span>HeelAura</span></h2>
+
+            <p class="description">
+                HeelAura is a footwear brand that celebrates
+                elegance, confidence, and personal style.
+                We believe every step should make a statement.
+            </p>
+
+            <p class="description">
+                From classic stilettos to modern heels, our
+                collection is designed for every occasion.
+            </p>
+
+            <div class="buttons">
+                <button class="collection-btn"
+                    onclick="showAlert('Explore our Collection!')">
+                    Our Collection
+                </button>
+
+                <button class="contact-btn"
+                    onclick="showAlert('Contact Us!')">
+                    Contact Us
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
