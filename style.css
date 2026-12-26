@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4ede5;
+    color: #241b17;
+}
+
+/* Navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 6%;
+    background: #171310;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #e5c6a3;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-links button:hover {
+    color: #e5c6a3;
+}
+
+/* Home Section */
+
+.home {
+    display: flex;
+    align-items: center;
+    min-height: 88vh;
+    background: #f4ede5;
+}
+
+.content {
+    width: 40%;
+    padding: 50px;
+}
+
+.tag {
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #9c714d;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.content h2 {
+    font-family: Georgia, serif;
+    font-size: 70px;
+    line-height: 1.1;
+}
+
+.content h2 span {
+    display: block;
+    color: #a16c45;
+    font-style: italic;
+}
+
+.description {
+    font-size: 18px;
+    color: #66564a;
+    line-height: 1.7;
+    margin: 25px 0;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.buttons button {
+    padding: 15px 25px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.shop-btn {
+    background: #241b17;
+    color: white;
+    border: 2px solid #241b17;
+}
+
+.shop-btn:hover {
+    background: #a16c45;
+    border-color: #a16c45;
+}
+
+.explore-btn {
+    background: transparent;
+    color: #241b17;
+    border: 2px solid #241b17;
+}
+
+.explore-btn:hover {
+    background: #241b17;
+    color: white;
+}
+
+/* Bigger Image */
+
+.image {
+    width: 60%;
+    height: 88vh;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+    }
+
+    .content {
+        width: 100%;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .content h2 {
+        font-size: 48px;
+    }
+
+    .image {
+        width: 100%;
+        height: 400px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+}
